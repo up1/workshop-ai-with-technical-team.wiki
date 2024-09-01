@@ -1,6 +1,7 @@
 # Local LLM with Ollama
 * [Ollama 3](https://ollama.com/)
   * [Software requirement](https://llamaimodel.com/requirements/#google_vignette)
+  * [FAQ](https://github.com/ollama/ollama/blob/main/docs/faq.md)
 * [LiteLLM](https://www.litellm.ai/)
 * [Open Web UI](https://openwebui.com/)
 
