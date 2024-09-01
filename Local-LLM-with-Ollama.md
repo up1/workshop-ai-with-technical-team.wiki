@@ -3,6 +3,7 @@
   * [Software requirement](https://llamaimodel.com/requirements/#google_vignette)
   * [FAQ](https://github.com/ollama/ollama/blob/main/docs/faq.md)
 * [LiteLLM](https://www.litellm.ai/)
+  * [List of Providers](https://docs.litellm.ai/docs/providers)
 * [Open Web UI](https://openwebui.com/)
 
 ## Install Ollama
