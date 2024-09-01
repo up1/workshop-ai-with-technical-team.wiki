@@ -30,6 +30,12 @@ NAME           	ID          	SIZE  	PROCESSOR	UNTIL
 llama3.1:latest	91ab477bec9d	6.7 GB	100% GPU 	4 minutes from now
 ```
 
+Stop Ollama server
+```
+$pgrep ollama
+$kill -9 <pid>
+```
+
 ## Start LiteLLM and Open Web UI with Docker compose
 
 File `docker-compose.yml`
@@ -62,6 +68,25 @@ services:
       - ./litellm_config.yaml:/litellm_config.yaml
 volumes:
   open-webui:
+```
+
+Config for LiteLLM with models
+* litellm_config.yaml
+```
+model_list:
+  - model_name: gpt-4o
+    litellm_params:
+      model: openai/gpt-4o
+  - model_name: claude-3-5-sonnet
+    litellm_params:
+      model: anthropic/claude-3-5-sonnet-20240620
+  - model_name: gemini-1.5-pro-latest
+    litellm_params:
+      model: gemini/gemini-1.5-pro-latest
+  - model_name: "ollama3.1"
+    litellm_params:
+      model: "ollama/llama3.1"
+      api_base: "http://165.22.51.231:11434"
 ```
 
 Run
