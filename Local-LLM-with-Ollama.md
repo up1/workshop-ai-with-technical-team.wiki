@@ -6,6 +6,11 @@
 ## Install Ollama
 * Download from https://ollama.com/
 
+Download model
+```
+$ollama run llama3.1
+```
+
 List of models
 ```
 $ollama list
