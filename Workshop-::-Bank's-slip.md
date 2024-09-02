@@ -38,6 +38,8 @@ Describe the solution, and breaking the solution down as a task list based on th
 And we will refer this task list as our master plan.
 ```
 
+## 2. Prompt task by task
+* Review and change your prompt
 
 
 ## Reference Websites
