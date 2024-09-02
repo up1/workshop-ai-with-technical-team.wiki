@@ -37,3 +37,8 @@ Don’t generate code.
 Describe the solution, and breaking the solution down as a task list based on the guidance mentioned above. 
 And we will refer this task list as our master plan.
 ```
+
+
+
+## Reference Websites
+* [An example of LLM prompting for programming](https://martinfowler.com/articles/2023-chatgpt-xu-hao.html)
