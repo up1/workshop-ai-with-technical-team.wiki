@@ -86,7 +86,7 @@ model_list:
   - model_name: "ollama3.1"
     litellm_params:
       model: "ollama/llama3.1"
-      api_base: "http://159.223.53.44:11434/"
+      api_base: "http://159.223.53.44:11434"
 ```
 
 Run
