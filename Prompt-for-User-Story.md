@@ -34,14 +34,15 @@ Template Instructions: The following template format combines the Mike Cohn User
 *   **and Given** [additional Given context statements as needed]
 *   **When**: [Event occurs]
 *   **Then**: [Expected outcome]
-*   **Example data with input and expected result**
-    * Success case : Result in table format
-    * Failure case : Result in table format
-    * Edge case : Result in table format
-    * Security case : Result in table format
+*   **Example data with input and expected result in table format**
+    * Success cases
+    * Failure cases
+    * Edge cases
+    * Security cases
 
 {QUESTION}
 Rewrite the 'Incoming Feature Requests' using the 'User Story Format.'
+
 ```
 
 
