@@ -16,7 +16,10 @@ Are you ready ?
 Feature  1
 A specific beverage order of 100.00 baht is equivalent to 1 reward point.
 
-* Pepsi 100cc = 100 baht
+Detail of beverage
+* Name: Pepsi 100cc
+* Price: 100 baht
+* Quantity: 1
 ```
 
 ## Step 2 :: Feature 2
