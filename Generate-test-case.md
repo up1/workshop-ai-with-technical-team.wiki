@@ -1,3 +1,10 @@
+## Structure of Prompt
+* Task
+* Context
+* Instruction
+* Input
+* Output indicator
+
 ## Step 1 :: Define instruction and format of output
 ```
 Your task is to create a positive scenario test case for the given feature. 
