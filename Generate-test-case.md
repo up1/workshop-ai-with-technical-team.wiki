@@ -36,3 +36,7 @@ Place an order for beverages and other items.
 Conditions: In the case of using discounts, there are discounts of 5 baht, 10 baht, and 15 baht for beverage orders with a purchase price greater than 200.00 baht.
 ```
 
+
+### Reference Websites
+* [Top 10 ChatGPT Prompts for Quality Testing You Can Use Right Away](https://www.qable.io/blog/top-10-chatgpt-prompts-for-quality-testing)
+
