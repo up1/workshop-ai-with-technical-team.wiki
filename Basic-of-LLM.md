@@ -6,8 +6,15 @@
 * [OpenAI Tokenizer](https://platform.openai.com/tokenizer)
 * [Tiktoken](https://github.com/openai/tiktoken)
 
-
 ```
+import tiktoken
+def num_tokens_from_string(string: str, encoding_name: str) -> int:
+    encoding = tiktoken.get_encoding(encoding_name)
+    num_tokens = len(encoding.encode(string))
+    return num_tokens
+
+print(num_tokens_from_string("I love you!", "cl100k_base"))
+# "cl100k_base" encoding model used from OpenAI's GPT-3 model, GPT-3.5-turbo and GPT-4
 ```
 
 ## 2. Sentence Embeddings
@@ -15,6 +22,42 @@
 * [Sentence-transformers](https://github.com/UKPLab/sentence-transformers)
 
 ```
+from sentence_transformers import SentenceTransformer
+
+def get_sentence_embeddings(sentences):
+    model = SentenceTransformer('sentence-transformers/all-MiniLM-L6-v2')
+    embeddings = model.encode(sentences, clean_up_tokenization_spaces=True)
+    return embeddings
+
+if __name__ == "__main__":
+    sentences = ["I love dogs", "I like cats"]
+    embeddings = get_sentence_embeddings(sentences)
+    print(embeddings)
+```
+
+## 3. Similarity
+```
+from sentence_transformers import SentenceTransformer
+
+# 1. Load a pretrained Sentence Transformer model
+model = SentenceTransformer("sentence-transformers/all-MiniLM-L6-v2")
+
+# The sentences to encode
+sentences = [
+    "The weather is lovely today.",
+    "It's so sunny outside!",
+    "He drove to the stadium.",
+]
+
+# 2. Calculate embeddings by calling model.encode()
+embeddings = model.encode(sentences, clean_up_tokenization_spaces=True)
+print(embeddings.shape) # (item=3, dimension=384)
+
+# 3. Calculate the embedding similarities
+similarities = model.similarity(embeddings, embeddings)
+print(model.similarity_fn_name)
+print(similarities)
+
 ```
 
 
