@@ -8,6 +8,7 @@
   * [ChatGPT](https://chatgpt.com/)
   * [Claude AI](https://claude.ai/)
   * [Perplexity](https://www.perplexity.ai/)
+  * [DeepSeek](https://www.deepseek.com/)
 * Workshop with coding
   * [GitHub Copilot in VSCode](https://code.visualstudio.com/docs/copilot/overview)
     * สามารถใช้ Free ได้ แต่ถ้าให้ใช้แบบ Team จะช่วยให้ไม่ติด limit ในการใช้งาน
