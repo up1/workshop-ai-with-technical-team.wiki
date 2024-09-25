@@ -92,3 +92,19 @@ Q: แกง
 A: พะโล้
 
 ```
+
+## Try another prompt
+```
+You are a smart agent that extracts time of an event from text. Answer concisely:
+
+Q: it is going to rain tomorrow 
+A: tomorrow
+
+Q: What do you think about afternoon lunch? 
+A: afternoon
+
+Q: Bus leaves at 12:45 tomorrow from platform 12. 
+A: 12:45 tomorrow 
+
+You must extract time from my question, Are you ready ?
+```
