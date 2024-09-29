@@ -2,6 +2,17 @@
 * Tokenizer
 * Embedding
 
+## 0. File `requirements.txt`
+```
+tiktoken
+sentence-transformers
+```
+
+Install
+```
+$pip install -r requirements.txt
+```
+
 ## 1. Calculate number of tokens
 * [OpenAI Tokenizer](https://platform.openai.com/tokenizer)
 * [Tiktoken](https://github.com/openai/tiktoken)
