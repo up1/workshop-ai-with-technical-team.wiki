@@ -8,6 +8,12 @@ tiktoken
 sentence-transformers
 ```
 
+Setup environment for Python
+```
+$python -m venv ./demo/venv
+$source ./demo/venv/bin/activate
+```
+
 Install
 ```
 $pip install -r requirements.txt
