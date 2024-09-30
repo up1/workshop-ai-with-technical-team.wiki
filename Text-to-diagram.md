@@ -181,3 +181,6 @@ def sidebar():
 ```
 streamlit run main.py
 ```
+
+Open application in web browser
+* http://localhost:8501/
