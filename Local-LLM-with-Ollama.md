@@ -23,6 +23,7 @@ llama3.1:latest	91ab477bec9d	4.7 GB	10 days ago
 
 Start server
 ```
+$OLLAMA_HOST=0.0.0.0:11434
 $ollama serve
 
 $ollama ps
