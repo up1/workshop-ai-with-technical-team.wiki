@@ -184,3 +184,12 @@ streamlit run main.py
 
 Open application in web browser
 * http://localhost:8501/
+
+### Sample prompt to generate sequence diagram
+```
+Step to login
+1. login with username and password
+2. Submit from to api gateway and redirect to auth service
+3. Auth service check data in LDAP
+4. Send result back to user
+```
