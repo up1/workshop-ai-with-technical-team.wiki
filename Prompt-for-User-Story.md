@@ -9,7 +9,7 @@
 
 ## Incoming Feature Requests
 1. Feature request from a stackholder via email:
-   "I want log login to system with email and strong password"
+   "I want login to system with email and strong password"
 
 2. Feature request from a stackholder via LINE chat:
   "We need a feature in the app that immediately notifies the user about the progress of their pizza delivery. As soon as a pizza order is placed, the app should give them a detailed timeline showing when the pizza is being prepared, when it's being baked, when it's ready for delivery, and the exact minute it should arrive at their doorstep. This should be visible every time they open the app. I want numbers and graphs - let's quantify this experience."
