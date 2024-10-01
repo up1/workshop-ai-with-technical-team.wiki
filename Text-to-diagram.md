@@ -193,3 +193,6 @@ Step to login
 3. Auth service check data in LDAP
 4. Send result back to user
 ```
+
+### Reference
+https://github.com/jgordley/MermaidGPT
