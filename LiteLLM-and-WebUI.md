@@ -1,3 +1,21 @@
+## litellm_config.yaml
+```
+model_list:
+  - model_name: gpt-4o
+    litellm_params:
+      model: openai/gpt-4o
+  - model_name: claude-3-5-sonnet
+    litellm_params:
+      model: anthropic/claude-3-5-sonnet-20240620
+  - model_name: gemini-1.5-pro-latest
+    litellm_params:
+      model: gemini/gemini-1.5-pro-latest
+  - model_name: "ollama3.xxxx"
+    litellm_params:
+      model: "ollama/llama3.1"
+      api_base: "http://159.223.53.44:11434"
+```
+
 ## docker-compose.yml
 ```
 services:
