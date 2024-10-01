@@ -33,4 +33,5 @@ volumes:
 Run
 ```
 $docker compose up -d
+$docker compose ps 
 ```
