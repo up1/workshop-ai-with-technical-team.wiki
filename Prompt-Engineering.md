@@ -108,3 +108,11 @@ A: 12:45 tomorrow
 
 You must extract time from my question, Are you ready ?
 ```
+
+## Sentiment
+```
+Q: For the sentence:
+"พนักงานบริการดีมาก สัญญาณก็ดี แต่ร้านอยู่ที่ไหน อยากได้ข้อมูลเพิ่มเติม จะได้ประกาศบนเว็บถูก",
+is the sentiment in this sentence positive or negative or neural?
+A: Answer (positive or negative or neural) the question step by step. The answer is:
+```
