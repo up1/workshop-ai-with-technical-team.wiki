@@ -29,3 +29,8 @@ services:
 volumes:
   open-webui:
 ```
+
+Run
+```
+$docker compose up -d
+```
