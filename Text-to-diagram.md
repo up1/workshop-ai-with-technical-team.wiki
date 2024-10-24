@@ -16,6 +16,7 @@ $source ./demo/venv/bin/activate
 ```
 streamlit
 Pillow
+openai
 ```
 
 Run
