@@ -12,14 +12,14 @@
 Download model
 * [List of models](https://ollama.com/library)
 ```
-$ollama run llama3.1
+$ollama run llama3.2:1b
 ```
 
 List of models
 ```
 $ollama list
 NAME           	ID          	SIZE  	MODIFIED    
-llama3.1:latest	91ab477bec9d	4.7 GB	10 days ago
+llama3.2:1b    baf6a787fdff    1.3 GB    12 minutes ago  
 ```
 
 Access to Ollama API
