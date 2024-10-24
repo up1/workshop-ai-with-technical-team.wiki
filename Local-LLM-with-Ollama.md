@@ -120,3 +120,31 @@ ollama-webui-1     ghcr.io/open-webui/open-webui:main    "bash start.sh"        
 
 Access to Open web ui
 * http://localhost:33371/
+
+## Write code 
+* [List of APIs](https://github.com/ollama/ollama/blob/main/docs/api.md)
+* [Python and JavaScript](https://ollama.com/blog/python-javascript-libraries)
+
+Example with Python
+```
+$pip install ollama
+```
+
+Hello ollama
+```
+import ollama
+
+# Create server
+server = ollama.Client(host='http://128.199.88.214:11434')
+
+# Send question
+response = server.chat(
+    model='llama3.2:1b', 
+    messages=[
+  {
+    'role': 'user',
+    'content': 'Why is the sky blue?',
+  },
+])
+print(response['message']['content'])
+```
