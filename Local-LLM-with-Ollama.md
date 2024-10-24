@@ -10,6 +10,7 @@
 * Download from https://ollama.com/
 
 Download model
+* [List of models](https://ollama.com/library)
 ```
 $ollama run llama3.1
 ```
