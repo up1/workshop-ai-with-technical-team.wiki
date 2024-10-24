@@ -22,7 +22,10 @@ NAME           	ID          	SIZE  	MODIFIED
 llama3.1:latest	91ab477bec9d	4.7 GB	10 days ago
 ```
 
-Start server
+Access to Ollama API
+* http://localhost:11434
+
+Restart server (manual)
 ```
 $export SYSTEMD_EDITOR=vim
 $systemctl edit ollama.service
