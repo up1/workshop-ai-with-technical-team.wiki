@@ -110,6 +110,7 @@ You must extract time from my question, Are you ready ?
 ```
 
 ## Sentiment
+* [AI for Thai](https://aiforthai.in.th/service_sa.php)
 ```
 Q: For the sentence:
 "พนักงานบริการดีมาก สัญญาณก็ดี แต่ร้านอยู่ที่ไหน อยากได้ข้อมูลเพิ่มเติม จะได้ประกาศบนเว็บถูก",
