@@ -6,3 +6,4 @@
 
 ## Example code
 * https://python.useinstructor.com/concepts/prompt_caching/#prompt-caching-in-openai
+* https://github.com/anthropics/anthropic-cookbook/blob/main/misc/prompt_caching.ipynb
