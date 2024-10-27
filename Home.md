@@ -2,4 +2,5 @@
 
 
 ## Tools
+* [Haiven team assistant](https://github.com/tw-haiven/haiven)
 * [Evaluating language models](https://github.com/openai/simple-evals/)
