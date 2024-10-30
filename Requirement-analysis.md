@@ -35,3 +35,4 @@ Login with username and password
 
 ## References
 * [Using AI for requirements analysis: A case study](https://www.thoughtworks.com/insights/blog/generative-ai/using-ai-requirements-analysis-case-study)
+* [Clarify User Initial Requirements(Requirement Engineering) — Prompt Engineering](https://medium.com/@ryan-zheng/prompting-programming-language-part-ii-requirements-clarification-prompt-b9495c7aa4d7)
