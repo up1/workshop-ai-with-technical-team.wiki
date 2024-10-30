@@ -5,6 +5,7 @@
 ## Examples
 * [Open AI Cookbook](https://github.com/openai/openai-cookbook)
 * [Anthropic Cookbook](https://github.com/anthropics/anthropic-cookbook/)
+* [Spring AI + RAG](https://www.baeldung.com/spring-ai-redis-rag-app)
 
 ## Tools
 * [Visualize from text](https://www.napkin.ai/)
