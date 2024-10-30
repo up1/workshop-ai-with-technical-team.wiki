@@ -1,5 +1,6 @@
 ## Prompt examples
 * https://github.com/simonw/tools
+* [Prompt Engineering Guide](https://www.promptingguide.ai/)
 
 
 ## Tools
