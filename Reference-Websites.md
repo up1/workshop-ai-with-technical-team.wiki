@@ -2,6 +2,9 @@
 * https://github.com/simonw/tools
 * [Prompt Engineering Guide](https://www.promptingguide.ai/)
 
+## Examples
+* [Open AI Cookbook](https://github.com/openai/openai-cookbook)
+* [Anthropic Cookbook](https://github.com/anthropics/anthropic-cookbook/)
 
 ## Tools
 * [Visualize from text](https://www.napkin.ai/)
