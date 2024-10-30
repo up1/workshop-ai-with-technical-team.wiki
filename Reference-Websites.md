@@ -8,6 +8,7 @@
 * [Spring AI + RAG](https://www.baeldung.com/spring-ai-redis-rag-app)
 
 ## Tools
+* [Awesome AI DevTools](https://github.com/jamesmurdza/awesome-ai-devtools)
 * [Visualize from text](https://www.napkin.ai/)
 * https://www.writewithai.xyz/
 * https://ollama.com/blog/llama3
