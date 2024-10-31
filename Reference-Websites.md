@@ -9,6 +9,7 @@
 
 ## Tools
 * [Awesome AI DevTools](https://github.com/jamesmurdza/awesome-ai-devtools)
+* [Awesome LLM](https://github.com/Hannibal046/Awesome-LLM)
 * [Visualize from text](https://www.napkin.ai/)
 * https://www.writewithai.xyz/
 * https://ollama.com/blog/llama3
