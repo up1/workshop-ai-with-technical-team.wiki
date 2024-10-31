@@ -5,6 +5,11 @@ It is used to improve reliability and accuracy, handle complex prompts,
 or perform a new task that the prompt engineer could not achieve.
 ```
 
+## Why Fine-Tune Language Models?
+* Customization for specific use cases
+* Improved steerability and reliability
+* Enhanced performance
+
 ## List pf demo
 * [Working with OpenAI-gpt-4o](https://github.com/up1/workshop-ai-with-technical-team/tree/main/workshop/fine-tuning/demo-openai)
 
