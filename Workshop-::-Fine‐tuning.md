@@ -5,6 +5,9 @@ It is used to improve reliability and accuracy, handle complex prompts,
 or perform a new task that the prompt engineer could not achieve.
 ```
 
+## List pf demo
+* [Working with OpenAI-gpt-4o](https://github.com/up1/workshop-ai-with-technical-team/tree/main/workshop/fine-tuning/demo-openai)
+
 
 ### Reference websites
 * [OpenAIFine-tuning](https://platform.openai.com/docs/guides/fine-tuning/fine-tuning)
