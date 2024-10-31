@@ -6,6 +6,7 @@
 * [Open AI Cookbook](https://github.com/openai/openai-cookbook)
 * [Anthropic Cookbook](https://github.com/anthropics/anthropic-cookbook/)
 * [Spring AI + RAG](https://www.baeldung.com/spring-ai-redis-rag-app)
+* [21 Lessons, Get Started Building with Generative AI](https://microsoft.github.io/generative-ai-for-beginners/#/)
 
 ## Tools
 * [Awesome AI DevTools](https://github.com/jamesmurdza/awesome-ai-devtools)
