@@ -64,7 +64,7 @@ services:
     image: ghcr.io/open-webui/open-webui:main
     restart: unless-stopped
     ports:
-      - '127.0.0.1:33371:8080'
+      - '8080:8080'
     environment:
       - OPENAI_API_KEY=dummy
       - OPENAI_API_BASE_URL=http://litellm:4000/v1
@@ -79,7 +79,7 @@ services:
     ports:
       - '127.0.0.1:33372:4000'
     environment:
-      - LITELLM_MASTER_KEY=dummy
+      #- LITELLM_MASTER_KEY=dummy
       - OPENAI_API_KEY
       - GEMINI_API_KEY
       - ANTHROPIC_API_KEY
@@ -119,7 +119,7 @@ ollama-webui-1     ghcr.io/open-webui/open-webui:main    "bash start.sh"        
 ```
 
 Access to Open web ui
-* http://localhost:33371/
+* http://localhost:8080
 
 ## Write code 
 * [List of APIs](https://github.com/ollama/ollama/blob/main/docs/api.md)
