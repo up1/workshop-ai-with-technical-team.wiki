@@ -2,6 +2,9 @@
 * https://github.com/simonw/tools
 * [Prompt Engineering Guide](https://www.promptingguide.ai/)
 
+## RAG
+* [Google RAG](https://github.com/GoogleCloudPlatform/generative-ai)
+
 ## Examples
 * [Open AI Cookbook](https://github.com/openai/openai-cookbook)
 * [Anthropic Cookbook](https://github.com/anthropics/anthropic-cookbook/)
