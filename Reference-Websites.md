@@ -1,3 +1,6 @@
+## Libraries
+* [GenAI Script](https://microsoft.github.io/genaiscript/)
+
 ## Prompt examples
 * https://github.com/simonw/tools
 * [Prompt Engineering Guide](https://www.promptingguide.ai/)
@@ -14,6 +17,7 @@
 ## Tools
 * [Awesome AI DevTools](https://github.com/jamesmurdza/awesome-ai-devtools)
 * [Awesome LLM](https://github.com/Hannibal046/Awesome-LLM)
+* [Aider is AI pair programming in your terminal](https://aider.chat/)
 * [Visualize from text](https://www.napkin.ai/)
 * https://www.writewithai.xyz/
 * https://ollama.com/blog/llama3
