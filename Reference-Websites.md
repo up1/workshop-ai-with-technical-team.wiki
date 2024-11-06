@@ -5,10 +5,8 @@
 * https://github.com/simonw/tools
 * [Prompt Engineering Guide](https://www.promptingguide.ai/)
 
-## RAG
+## RAG and Example
 * [Google RAG](https://github.com/GoogleCloudPlatform/generative-ai)
-
-## Examples
 * [Open AI Cookbook](https://github.com/openai/openai-cookbook)
 * [Anthropic Cookbook](https://github.com/anthropics/anthropic-cookbook/)
 * [Spring AI + RAG](https://www.baeldung.com/spring-ai-redis-rag-app)
