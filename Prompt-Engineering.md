@@ -4,6 +4,11 @@
 * [OpenAI's Prompt engineering](https://platform.openai.com/docs/guides/prompt-engineering)
 * [9 ChatGPT Frameworks to master Prompt Engineering](https://twitter.com/pradeepeth/status/1673271866696544257)
 
+## Problems
+* How LLM work ?
+
+* Count the number of times the letter "e" appears in my name, Justin Sheehy
+* Count the Number of "r" in the Word "Strawberry"
 
 ## Static Prompt
 * Instruction
