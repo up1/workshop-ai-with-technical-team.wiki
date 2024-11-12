@@ -4,6 +4,7 @@
 ## Prompt examples
 * https://github.com/simonw/tools
 * [Prompt Engineering Guide](https://www.promptingguide.ai/)
+* [Coral AI Tutorials](https://tutorials.getcoralai.com)
 
 ## RAG and Example
 * [Google RAG](https://github.com/GoogleCloudPlatform/generative-ai)
