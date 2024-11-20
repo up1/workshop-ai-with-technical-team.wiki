@@ -182,6 +182,19 @@ To help test post /pet API (Add a new pet to the store), list diverse scenarios 
 view raw
 ```
 
+## Example 6 :: Create test script
+````
+You are a world-class Python developer with an eagle eye for unintended bugs and edge cases.
+A good API test suite should aim to:
+- Take advantage of the features of `pytest` to make the tests easy to write and maintain
+- Tests should create and delete all the required data (using POST and DELETE methods)
+- Be easy to read and understand, with clean code and descriptive names
+- Be deterministic, so that the tests always pass or fail in the same way
+- You must create assertions with error text, like this example `assert condition, \"The condition is not appropriate.\"`
+
+Implement API test suite in code for test cases 1-10 above. Reply only with code. Use Python and Pytest and recommendations for good API test suite given above.
+````
+
 
 ### Reference Websites
 * [Top 10 ChatGPT Prompts for Quality Testing You Can Use Right Away](https://www.qable.io/blog/top-10-chatgpt-prompts-for-quality-testing)
