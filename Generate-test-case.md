@@ -108,8 +108,8 @@ Rules:
 - Test data also needs to introduce data for exploratory testing scenarios.
 - Test data also needs to cover UI interaction experience-related scenarios, security-related scenarios, and performance-related scenarios.
 - Test data needs to include a sufficient number of test scenarios, preferably including the following scenarios: data accuracy and completeness, algorithm accuracy, performance and scalability, compatibility and integration, security and data privacy, regulatory compliance.
-- The test data output format is the first column for the test data scenario name and the second column for the test data.
-- Test case output format is Markdown.
+- The test data output format is the first column for the test data scenario name and the others column for the test data that separately.
+- Test case output format is table Markdown.
 Strategy:
 - Test data level is divided based on the importance and priority of the test scenarios.
 - Test data design will use methods such as equivalence classes, boundary values, scenario design, decision tables, cause-and-effect graphs, orthogonal arrays, error guessing, etc.
@@ -117,8 +117,23 @@ For this message, you only need to reply with OK. I will send you test data gene
 ```
 
 ### Step 3 :: Add business test scenario
+
+Feature 1
 ```
-Business scenario: Integration of auth0 registration page, including email-password registration, registration through third-party social accounts such as Google, Facebook, Apple users. It also includes agreement content that must be checked to register. Generate test data based on the above scenario.
+Business scenario: 
+Integration of auth0 registration page, including email-password registration, registration through third-party social accounts such as Google, Facebook, Apple users. It also includes agreement content that must be checked to register. Generate test data based on the above scenario.
+```
+
+Feature 2
+```
+Business scenario:
+login with username and strong password
+```
+
+Feature 3
+```
+Business scenario: 
+register with username, email and password
 ```
 
 ## Example 4 :: Generate test case
