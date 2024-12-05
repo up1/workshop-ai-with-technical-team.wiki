@@ -5,6 +5,7 @@
 * [Anthropics](https://github.com/anthropics/anthropic-cookbook)
 * [Llama_index](https://github.com/run-llama/llama_index)
 * [Milvus](https://milvus.io/docs/contextual_retrieval_with_milvus.md)
+* [LangChain](https://github.com/langchain-ai/langchain/blob/master/cookbook/)
 
 
 ## Tools
