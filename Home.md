@@ -6,7 +6,7 @@
 * [Llama_index](https://github.com/run-llama/llama_index)
 * [Milvus](https://milvus.io/docs/contextual_retrieval_with_milvus.md)
 * [LangChain](https://github.com/langchain-ai/langchain/blob/master/cookbook/)
-
+* [Google Cloud](https://github.com/GoogleCloudPlatform/generative-ai)
 
 ## Tools
 * [Haiven team assistant](https://github.com/tw-haiven/haiven)
