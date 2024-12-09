@@ -7,6 +7,7 @@
 * [Milvus](https://milvus.io/docs/contextual_retrieval_with_milvus.md)
 * [LangChain](https://github.com/langchain-ai/langchain/blob/master/cookbook/)
 * [Google Cloud](https://github.com/GoogleCloudPlatform/generative-ai)
+* [.Net AI Sample](https://github.com/dotnet/ai-samples)
 
 ## Tools
 * [Haiven team assistant](https://github.com/tw-haiven/haiven)
