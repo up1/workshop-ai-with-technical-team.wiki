@@ -17,6 +17,7 @@
     * [API](https://platform.openai.com/apps)
       * ค่าสมัคร 5 USD โดยเข้าไปเพิ่มข้อมูลบัตร credit/debit ในส่วนของ billing ได้
 * [Docker desktop](https://www.docker.com/products/docker-desktop/)
+  * Install Vector Database
 
 ### Optional
 * Local LLM
