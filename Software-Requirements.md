@@ -15,9 +15,10 @@
       * [GitHub Copilot Pricing](https://github.com/pricing) 
   * สมัครใช้งาน API ของ OpenAI (ไม่ใช่ ChatGPT) เพื่อให้สามารถใช้ API Token ในการเขียน code เพื่อ custom ในเรื่องต่าง ๆ ที่ต้องการ
     * [API](https://platform.openai.com/apps)
-      * ค่าสมัคร 5 USD โดยเข้าไปเพิ่มข้อมูลบัตตร credit ในส่วนของ billing ได้
+      * ค่าสมัคร 5 USD โดยเข้าไปเพิ่มข้อมูลบัตร credit/debit ในส่วนของ billing ได้
 * [Docker desktop](https://www.docker.com/products/docker-desktop/)
 
 ### Optional
 * Local LLM
   * [Ollama 3](https://ollama.com/blog/llama3)
+  * [LM Studio](https://lmstudio.ai/)
