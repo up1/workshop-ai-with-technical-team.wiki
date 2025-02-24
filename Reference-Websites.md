@@ -21,3 +21,10 @@
 * https://www.writewithai.xyz/
 * https://ollama.com/blog/llama3
 * https://ollama.com/blog/tool-support
+
+## Evaluate
+* https://docs.confident-ai.com/docs/metrics-llm-evals
+* https://www.datacamp.com/tutorial/deepeval
+
+## Caching
+* https://platform.openai.com/docs/guides/prompt-caching
