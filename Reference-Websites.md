@@ -21,6 +21,7 @@
 * https://www.writewithai.xyz/
 * https://ollama.com/blog/llama3
 * https://ollama.com/blog/tool-support
+* [Text-to-SQL](https://huggingface.co/spaces?sort=trending&search=sql)
 
 ## Evaluate
 * https://docs.confident-ai.com/docs/metrics-llm-evals
