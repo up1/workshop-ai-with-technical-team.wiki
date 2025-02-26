@@ -4,6 +4,7 @@
 
 ## 0. File `requirements.txt`
 * [SentenceTransformers](https://sbert.net/) required Python 3.9+
+* [Manage Python version with UV](https://github.com/astral-sh/uv?tab=readme-ov-file#python-versions)
 ```
 tiktoken
 sentence-transformers
