@@ -3,6 +3,7 @@
 * Embedding
 
 ## 0. File `requirements.txt`
+* [SentenceTransformers](https://sbert.net/) required Python 3.9+
 ```
 tiktoken
 sentence-transformers
