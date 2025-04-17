@@ -10,5 +10,6 @@
     * Anthropic
   * Response/semantic
 * Function calling
+  * [React with langchain](https://github.com/up1/workshop-ai-with-technical-team/tree/main/workshop/demo-react)
 
 
