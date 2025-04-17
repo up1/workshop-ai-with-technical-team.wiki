@@ -4,8 +4,10 @@
   * Transformer process
     * Tokenizer
     * Embedding
-* Caching
-  * Context/prompt 
+* [Caching](https://github.com/up1/workshop-ai-with-technical-team/wiki/Prompt-caching)
+  * [Context/prompt](https://github.com/up1/workshop-ai-with-technical-team/tree/main/workshop/demo-caching)
+    * OpenAI
+    * Anthropic
   * Response/semantic
 * Function calling
 
