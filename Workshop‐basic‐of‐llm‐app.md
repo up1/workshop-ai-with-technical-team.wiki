@@ -12,5 +12,7 @@
 * Function calling
   * [Working with OpenAI](https://github.com/up1/workshop-ai-with-technical-team/tree/main/workshop/demo-function-calling)
   * [React with langchain](https://github.com/up1/workshop-ai-with-technical-team/tree/main/workshop/demo-react)
+* [MCP = Model Context Protocol](https://modelcontextprotocol.io/)
+  * [Demo](https://github.com/up1/workshop-ai-with-technical-team/tree/main/workshop/demo-mcp)
 
 
