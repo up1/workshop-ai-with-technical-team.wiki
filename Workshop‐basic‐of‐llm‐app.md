@@ -5,10 +5,11 @@
     * [Zero shot](https://www.promptingguide.ai/techniques/zeroshot)   
     * [CoT](https://www.promptingguide.ai/techniques/cot)
     * [Large Language Models are Zero-Shot Reasoners](https://arxiv.org/abs/2205.11916)
-* [Basic ok LLM](https://github.com/up1/workshop-ai-with-technical-team/wiki/Basic-of-LLM)
+* [Basic oด LLM](https://github.com/up1/workshop-ai-with-technical-team/wiki/Basic-of-LLM)
   * Transformer process
     * Tokenizer
     * Embedding
+  * Problem and solution ?
 * [Caching](https://github.com/up1/workshop-ai-with-technical-team/wiki/Prompt-caching)
   * [Context/prompt](https://github.com/up1/workshop-ai-with-technical-team/tree/main/workshop/demo-caching)
     * OpenAI
