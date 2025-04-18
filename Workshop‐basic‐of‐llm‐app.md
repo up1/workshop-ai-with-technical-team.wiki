@@ -20,8 +20,9 @@
 * [MCP = Model Context Protocol](https://modelcontextprotocol.io/)
   * [Demo](https://github.com/up1/workshop-ai-with-technical-team/tree/main/workshop/demo-mcp)
 * RAG (Retrieval-Augmented Generation)
-  * Data source = Website
-  * Vector database = [Chroma](https://www.trychroma.com/)
+  * [RAG workshop](https://github.com/up1/workshop-ai-with-technical-team/blob/main/workshop/rag/demo-chromadb/README.md)
+     * Data source = Website
+     * Vector database = [Chroma](https://www.trychroma.com/)
   * Processing
     * Chunking or splitting
     * Embedding
