@@ -1,10 +1,10 @@
 # Workshop of Basic LLM app
 * [Prompt engineering](https://github.com/up1/workshop-ai-with-technical-team/wiki/Prompt-Engineering)
-  * [React](https://www.promptingguide.ai/techniques/react)
   * Zero shot and CoT
     * [Zero shot](https://www.promptingguide.ai/techniques/zeroshot)   
     * [CoT](https://www.promptingguide.ai/techniques/cot)
     * [Large Language Models are Zero-Shot Reasoners](https://arxiv.org/abs/2205.11916)
+  * [React](https://www.promptingguide.ai/techniques/react)
 * [Basic of LLM](https://github.com/up1/workshop-ai-with-technical-team/wiki/Basic-of-LLM)
   * Transformer process
     * Tokenizer
