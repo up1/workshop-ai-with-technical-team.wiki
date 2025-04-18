@@ -32,6 +32,7 @@
     * Store data in to Vector database
     * Similarity or Relevance search
     * Re-ranking
+    * Evaluate
 * CAG (Cache-Augmented Generation)
     
 
