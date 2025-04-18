@@ -19,5 +19,16 @@
   * [React with langchain](https://github.com/up1/workshop-ai-with-technical-team/tree/main/workshop/demo-react)
 * [MCP = Model Context Protocol](https://modelcontextprotocol.io/)
   * [Demo](https://github.com/up1/workshop-ai-with-technical-team/tree/main/workshop/demo-mcp)
+* RAG (Retrieval-Augmented Generation)
+  * Data source = Website
+  * Vector database = [Chroma](https://www.trychroma.com/)
+  * Processing
+    * Chunking or splitting
+    * Embedding
+    * Store data in to Vector database
+    * Similarity or Relevance search
+    * Re-ranking
+* CAG (Cache-Augmented Generation)
+    
 
 
