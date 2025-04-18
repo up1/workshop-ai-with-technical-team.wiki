@@ -5,7 +5,7 @@
     * [Zero shot](https://www.promptingguide.ai/techniques/zeroshot)   
     * [CoT](https://www.promptingguide.ai/techniques/cot)
     * [Large Language Models are Zero-Shot Reasoners](https://arxiv.org/abs/2205.11916)
-* [Basic oด LLM](https://github.com/up1/workshop-ai-with-technical-team/wiki/Basic-of-LLM)
+* [Basic of LLM](https://github.com/up1/workshop-ai-with-technical-team/wiki/Basic-of-LLM)
   * Transformer process
     * Tokenizer
     * Embedding
@@ -14,7 +14,7 @@
   * [Context/prompt](https://github.com/up1/workshop-ai-with-technical-team/tree/main/workshop/demo-caching)
     * OpenAI
     * Anthropic
-  * Response/semantic
+  * [Response/semantic](https://github.com/up1/workshop-ai-with-technical-team/tree/main/workshop/demo-caching/demo-semantic-caching)
 * Function calling
   * [Working with OpenAI](https://github.com/up1/workshop-ai-with-technical-team/tree/main/workshop/demo-function-calling)
   * [React with langchain](https://github.com/up1/workshop-ai-with-technical-team/tree/main/workshop/demo-react)
