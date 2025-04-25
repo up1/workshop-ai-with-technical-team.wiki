@@ -11,11 +11,10 @@
   * [DeepSeek](https://www.deepseek.com/)
 * [Docker desktop](https://www.docker.com/products/docker-desktop/)
   * Install Vector Database
-
-### Optional
 * Local LLM
   * [Ollama 3](https://ollama.com/blog/llama3)
-  * [LM Studio](https://lmstudio.ai/)
+
+### Optional
 * Workshop with coding
   * [GitHub Copilot in VSCode](https://code.visualstudio.com/docs/copilot/overview)
     * สามารถใช้ Free ได้ แต่ถ้าให้ใช้แบบ Team จะช่วยให้ไม่ติด limit ในการใช้งาน
