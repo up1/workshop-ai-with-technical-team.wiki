@@ -7,6 +7,9 @@
 * [Coral AI Tutorials](https://tutorials.getcoralai.com)
 
 ## RAG and Example
+* [RAG Implementation]
+  * https://comfyai.app/article/llm-applications/retrieval-augmented-generation
+  * https://huggingface.co/learn/cookbook/en/advanced_rag
 * [Google RAG](https://github.com/GoogleCloudPlatform/generative-ai)
 * [Open AI Cookbook](https://github.com/openai/openai-cookbook)
 * [Anthropic Cookbook](https://github.com/anthropics/anthropic-cookbook/)
