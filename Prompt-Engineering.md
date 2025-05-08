@@ -4,6 +4,7 @@
 * [OpenAI's Prompt engineering](https://platform.openai.com/docs/guides/prompt-engineering)
 * [9 ChatGPT Frameworks to master Prompt Engineering](https://twitter.com/pradeepeth/status/1673271866696544257)
 * [Prompt engineering for Copilot Chat](https://docs.github.com/en/copilot/using-github-copilot/copilot-chat/prompt-engineering-for-copilot-chat)
+* [Learn Prompting](https://learnprompting.org/)
 
 ## Problems
 * How LLM work ?
