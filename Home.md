@@ -15,3 +15,5 @@
 * [Evaluating language models](https://github.com/openai/simple-evals/)
 * [LangChain](https://python.langchain.com/docs/integrations/chat/)
 * [MCP Servers](https://mcp.so/)
+* Create with [LlamaIndex](https://www.llamaindex.ai/)
+  * https://github.com/run-llama/create-llama
