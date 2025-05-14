@@ -1,5 +1,8 @@
 # Welcome to the workshop-ai-with-technical-team wiki!
 
+## Related courses and workshops
+* [Develop Basic LLM App](https://github.com/up1/workshop-basic-llm)
+
 ## Cookbooks
 * [OpenAI](https://github.com/openai/openai-cookbook)
 * [Anthropics](https://github.com/anthropics/anthropic-cookbook)
