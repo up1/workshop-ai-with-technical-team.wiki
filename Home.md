@@ -12,6 +12,7 @@
 * [Google Cloud](https://github.com/GoogleCloudPlatform/generative-ai)
 * [.Net AI Sample](https://github.com/dotnet/ai-samples)
 * [Gemini](https://github.com/google-gemini/cookbook)
+* [Agno](https://github.com/agno-agi/agno/tree/main/cookbook)
 
 ## RAG techniques
 * https://github.com/FareedKhan-dev/all-rag-techniques
