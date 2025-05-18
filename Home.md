@@ -13,6 +13,7 @@
 * [.Net AI Sample](https://github.com/dotnet/ai-samples)
 * [Gemini](https://github.com/google-gemini/cookbook)
 * [Agno](https://github.com/agno-agi/agno/tree/main/cookbook)
+* [Lancedb](https://github.com/lancedb/vectordb-recipes)
 
 ## RAG techniques
 * https://github.com/FareedKhan-dev/all-rag-techniques
