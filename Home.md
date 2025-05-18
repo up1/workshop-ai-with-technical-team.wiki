@@ -13,6 +13,11 @@
 * [.Net AI Sample](https://github.com/dotnet/ai-samples)
 * [Gemini](https://github.com/google-gemini/cookbook)
 
+## RAG techniques
+* https://github.com/FareedKhan-dev/all-rag-techniques
+* https://github.com/NirDiamant/RAG_Techniques
+* https://github.com/Danielskry/Awesome-RAG
+
 ## Tools
 * [Haiven team assistant](https://github.com/tw-haiven/haiven)
 * [Evaluating language models](https://github.com/openai/simple-evals/)
