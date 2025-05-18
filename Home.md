@@ -17,6 +17,7 @@
 * https://github.com/FareedKhan-dev/all-rag-techniques
 * https://github.com/NirDiamant/RAG_Techniques
 * https://github.com/Danielskry/Awesome-RAG
+* [Cloudflare AutoRAG](https://blog.cloudflare.com/introducing-autorag-on-cloudflare/)
 
 ## Tools
 * [Haiven team assistant](https://github.com/tw-haiven/haiven)
@@ -25,6 +26,7 @@
 * [MCP Servers](https://mcp.so/)
 * Create with [LlamaIndex](https://www.llamaindex.ai/)
   * https://github.com/run-llama/create-llama
+
 ## UIs
 * https://streamlit.io/
 * https://github.com/Chainlit/chainlit
