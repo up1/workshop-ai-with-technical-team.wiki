@@ -58,20 +58,24 @@ if __name__ == "__main__":
 ```
 import openai
 
+client = openai.Client()
+
 def get_openai_embeddings(sentences):
     embeddings = []
     for sentence in sentences:
-        response = openai.Embedding.create(
+        response = client.embeddings.create(
             input=sentence,
             model="text-embedding-ada-002"
         )
-        embeddings.append(response['data'][0]['embedding'])
+        embeddings.append(response.data[0].embedding)
     return embeddings
 
 if __name__ == "__main__":
     sentences = ["I love dogs", "I like cats"]
     embeddings = get_openai_embeddings(sentences)
     print(embeddings)
+    print("Dimension of embedding:", len(embeddings[0]))
+
 
 ```
 
