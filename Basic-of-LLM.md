@@ -8,6 +8,7 @@
 ```
 tiktoken
 sentence-transformers
+openai
 ```
 
 Setup environment for Python
@@ -35,7 +36,7 @@ def num_tokens_from_string(string: str) -> int:
 print(num_tokens_from_string("สวัสดีประเทศไทย"))
 ```
 
-## 2. Sentence Embeddings
+## 2.1 Sentence Embeddings
 * Token/word to vector (word2vec)
 * [Sentence-transformers](https://github.com/UKPLab/sentence-transformers)
 
@@ -51,6 +52,27 @@ if __name__ == "__main__":
     sentences = ["I love dogs", "I like cats"]
     embeddings = get_sentence_embeddings(sentences)
     print(embeddings)
+```
+
+## 2.2 OpenAI Embedding
+```
+import openai
+
+def get_openai_embeddings(sentences):
+    embeddings = []
+    for sentence in sentences:
+        response = openai.Embedding.create(
+            input=sentence,
+            model="text-embedding-ada-002"
+        )
+        embeddings.append(response['data'][0]['embedding'])
+    return embeddings
+
+if __name__ == "__main__":
+    sentences = ["I love dogs", "I like cats"]
+    embeddings = get_openai_embeddings(sentences)
+    print(embeddings)
+
 ```
 
 ## 3. Similarity
