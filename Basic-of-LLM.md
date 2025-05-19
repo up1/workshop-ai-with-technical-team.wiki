@@ -52,6 +52,7 @@ if __name__ == "__main__":
     sentences = ["I love dogs", "I like cats"]
     embeddings = get_sentence_embeddings(sentences)
     print(embeddings)
+    print(embeddings.shape)
 ```
 
 ## 2.2 OpenAI Embedding
