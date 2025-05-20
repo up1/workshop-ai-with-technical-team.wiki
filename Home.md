@@ -2,6 +2,7 @@
 
 ## Related courses and workshops
 * [Develop Basic LLM App](https://github.com/up1/workshop-basic-llm)
+* [Vibe coding](https://github.com/up1/workshop-vibe-coding)
 
 ## Cookbooks
 * [OpenAI](https://github.com/openai/openai-cookbook)
