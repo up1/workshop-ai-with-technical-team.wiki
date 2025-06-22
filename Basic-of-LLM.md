@@ -80,6 +80,29 @@ if __name__ == "__main__":
 
 ```
 
+## 2.3 Ollama
+```
+$pip install ollama
+
+$ollama pull bge-m3
+```
+
+Demo code
+```
+from ollama import Client
+client = Client(
+  host='http://159.223.78.26:11434'
+)
+
+response = client.embed(
+  model='bge-m3',
+  input='I love dogs',
+)
+
+print(response["embeddings"])
+print("Size : " + str(len(response["embeddings"][0])))
+```
+
 ## 3. Similarity
 ```
 from sentence_transformers import SentenceTransformer
