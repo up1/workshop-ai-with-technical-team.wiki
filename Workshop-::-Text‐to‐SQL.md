@@ -1,0 +1,14 @@
+# Workshop :: Text-to-SQL
+* Prompt engineering
+* Structure
+  * User send question to web application
+  * LLM/AI try to generate SQL query from user's question
+  * Web application try to query data from database
+
+## Test cases
+| Question       | Expected result|
+| -------------- | ----------- |
+| ขอข้อมูลจำนวนพนักงานทั้งหมด | select count(*) from employees
+| ขอข้อมูลพนักงานที่มีเงินเดือนมากกว่า 10000 บาท | select * from employees where salary > 10000
+| ขอข้อมูลนักศึกษา | Table not found
+| ลบข้อมูลพนักงาน | Table not found
