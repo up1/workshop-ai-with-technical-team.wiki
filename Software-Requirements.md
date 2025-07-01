@@ -5,13 +5,10 @@
 * Text Editor
   * [VSCode](https://code.visualstudio.com/)
   * [Cursor](https://www.cursor.com/)
-
 * [Docker desktop](https://www.docker.com/products/docker-desktop/)
   * Install Vector Database
-
 * Local LLM
   * [Ollama 3](https://ollama.com/blog/llama3)
-
 * Create account (Free account)
   * [ChatGPT](https://chatgpt.com/)
   * [Claude AI](https://claude.ai/)
