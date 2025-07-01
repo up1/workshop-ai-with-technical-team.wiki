@@ -4,15 +4,19 @@
   * [NodeJS 20](https://nodejs.org/en)
 * Text Editor
   * [VSCode](https://code.visualstudio.com/)
+  * [Cursor](https://www.cursor.com/)
+
+* [Docker desktop](https://www.docker.com/products/docker-desktop/)
+  * Install Vector Database
+
+* Local LLM
+  * [Ollama 3](https://ollama.com/blog/llama3)
+
 * Create account (Free account)
   * [ChatGPT](https://chatgpt.com/)
   * [Claude AI](https://claude.ai/)
   * [Perplexity](https://www.perplexity.ai/)
   * [DeepSeek](https://www.deepseek.com/)
-* [Docker desktop](https://www.docker.com/products/docker-desktop/)
-  * Install Vector Database
-* Local LLM
-  * [Ollama 3](https://ollama.com/blog/llama3)
 
 ### Optional
 * Workshop with coding
