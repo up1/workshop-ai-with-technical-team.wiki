@@ -96,3 +96,16 @@ if __name__ == "__main__":
     create_markdown_file(ocr_response)
     print("OCR processing complete. Markdown file created.")
 ```
+
+## 3. Typhoon OCR
+```
+from typhoon_ocr import ocr_document
+import os
+
+# please set env TYPHOON_API_KEY or OPENAI_API_KEY to use this function
+
+image_path = "./data/doc-scan.pdf"
+
+markdown = ocr_document(image_path)
+print(markdown)
+```
