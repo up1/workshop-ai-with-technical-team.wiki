@@ -98,6 +98,7 @@ if __name__ == "__main__":
 ```
 
 ## 3. Typhoon OCR
+* https://docs.opentyphoon.ai/en/ocr/
 ```
 from typhoon_ocr import ocr_document
 import os
