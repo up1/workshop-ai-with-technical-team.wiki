@@ -85,3 +85,17 @@ I want bulletproof testing for our finance tracker. Here's what I'm thinking:
 Set up the testing infrastructure with proper configuration, then write comprehensive tests for our existing features. I want to be confident that changes won't break anything.
 
 ```
+
+### Performance optimization
+```
+Our finance tracker is getting slower as users add more transactions. I'm seeing these specific issues:
+
+- Dashboard takes 3+ seconds to load when users have 1000+ transactions
+- The transaction list scrolling feels janky
+- Our bundle size has grown to over 1MB
+- API responses for transaction queries are taking 400ms+
+
+I want to optimize this systematically. Start with a performance audit - analyze our bundle, identify database query bottlenecks, and find frontend performance issues. Then implement the highest-impact optimizations first.
+
+I want to see before/after metrics for everything we change.
+```
