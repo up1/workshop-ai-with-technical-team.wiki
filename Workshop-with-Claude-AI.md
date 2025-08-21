@@ -4,6 +4,7 @@
   * APIs
   * Claude Code
 * Prompt engineering
+  * [Claude 4 prompt engineering best practices](https://docs.anthropic.com/en/docs/build-with-claude/prompt-engineering/claude-4-best-practices)
 * Working with APIs
 * Function calling
 * MCP (Model Context Protocol)
