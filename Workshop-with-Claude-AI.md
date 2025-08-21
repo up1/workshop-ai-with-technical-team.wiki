@@ -127,6 +127,20 @@ For tagged releases:
 Make this bulletproof - I never want broken code to reach production.
 ```
 
+### Add MCP
+```
+$claude mcp add brave-search -s project -- npx @modelcontextprotocol/server-brave-search
+```
+
+Check MCP status
+```
+/mcp
+```
+
+Using
+```
+Search for best practices for financial data security and implement appropriate measures in our API
+```
 
 
 ### Reference websites
