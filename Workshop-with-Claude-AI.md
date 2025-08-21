@@ -144,4 +144,5 @@ Search for best practices for financial data security and implement appropriate 
 
 
 ### Reference websites
+* https://www.somkiat.cc/hello-claude-code/
 * https://www.siddharthbharath.com/claude-code-the-complete-guide/
