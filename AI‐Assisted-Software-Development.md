@@ -141,6 +141,15 @@ Please consider both vertical and horizontal scaling strategies.
 * https://lovable.dev/
 * https://v0.app/
 
+### The AI Coding Workflow
+* Start with a clear specification
+* Generate initial code
+* Review and understand
+* Iterate and refine
+* Test and debug
+* Optimize and refactor
+* Repeat !!
+
 
 
 
