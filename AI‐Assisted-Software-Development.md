@@ -102,6 +102,11 @@ Thank you for that initial design. I have a few follow-up questions:
 3. How would this design need to change if we needed to [potential future requirement]?
 ```
 
+Generate diagram
+* https://excalidraw.com/
+* claude
+* chatgpt
+
 Generate Documenting Architecture Decisions
 ```
 Based on our discussion of the [component/system] architecture, 
@@ -115,11 +120,31 @@ can you help me create an Architecture Decision Record (ADR)? Please include:
 ```
 
 Database design
+* https://database.build/
 ```
 We need to design a database schema for [specific part of the system]. 
 Based on our requirements, can you suggest an initial schema design? 
 Please include tables, key fields, and relationships. 
 Also, consider potential indexing strategies for performance.
+```
+
+```
+I'm designing a database for [describe your application]. The main entities are:
+[List main entities]
+
+Key requirements:
+1. [Requirement 1, e.g., "Must support fast retrieval of user posts"]
+2. [Requirement 2, e.g., "Need to track user relationships (followers/following)"]
+3. [Requirement 3, e.g., "Must handle large volumes of time-series data for analytics"]
+
+Please suggest a database schema that includes:
+1. Tables and their columns (with appropriate data types)
+2. Primary and foreign key relationships
+3. Any necessary junction tables for many-to-many relationships
+4. Suggested indexes for performance
+5. Considerations for scalability
+
+Also, please explain the rationale behind your design choices.
 ```
 
 API design
