@@ -2,10 +2,60 @@
 
 
 ## 1. Preparation
+* Choose AI
+* IDE or Text editor
+* Version control
+* Prompts
+
+### Mindsets
+* AI is a tool
+* Iterative process
+* Verify and understand
+* Be specific in your requirement
+* Lean from AI suggestions
+
+### Basic of prompts
+Setting your project
+```
+I'm starting a new [type of project] using [programming language/framework]. 
+Can you suggest a basic file structure and essential dependencies I should consider?
+```
+
+AI's capability
+```
+What are the key strengths and limitations I should be aware of when using you for software development tasks?
+```
+
+Create coding plan
+```
+I want to build [brief project description]. 
+Can you help me break this down into manageable tasks and suggest an order of implementation?
+```
 
 
 
-## 2. Project planning, design and architecture
+## 2. Project initial and planning
+* Create knowledge based for your AI assistant
+  * Project overview
+  * Tech stack
+  * Key requirements
+  * Constraints
+  * Coding style
+
+Example prompt
+```
+I'm starting a new project and I'd like to create a knowledge base for you to reference throughout our development process. 
+
+The project is [brief description]. 
+We'll be using [tech stack]. 
+The key features we need to implement are [list features]. 
+Some important constraints to keep in mind are [list constraints]. 
+In terms of coding style, we prefer [mention preferences]. 
+
+Can you summarize this information and suggest any additional details we should include in our knowledge base?
+```
+
+
 
 
 
