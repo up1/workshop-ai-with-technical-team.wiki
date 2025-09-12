@@ -37,3 +37,5 @@
 
 ## Leader board
 * https://ai-vs-thai-exams.pages.dev/
+* [SWE-bench](https://www.swebench.com/)
+* [Embedding Leaderboard](https://huggingface.co/spaces/mteb/leaderboard)
