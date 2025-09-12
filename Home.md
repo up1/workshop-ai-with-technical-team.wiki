@@ -38,4 +38,5 @@
 ## Leader board
 * https://ai-vs-thai-exams.pages.dev/
 * [SWE-bench](https://www.swebench.com/)
+* [ProLLM Benchmarks](https://www.prollm.ai/leaderboard)
 * [Embedding Leaderboard](https://huggingface.co/spaces/mteb/leaderboard)
