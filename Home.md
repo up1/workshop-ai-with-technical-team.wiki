@@ -2,7 +2,9 @@
 
 ## Related courses and workshops
 * [Develop Basic LLM App](https://github.com/up1/workshop-basic-llm)
+* [Demo AI Coding](https://github.com/up1/demo-ai-coding)
 * [Vibe coding](https://github.com/up1/workshop-vibe-coding)
+* [Demo function calling and MCP](https://github.com/up1/demo-mcp-notion)
 
 ## Cookbooks
 * [OpenAI](https://github.com/openai/openai-cookbook)
