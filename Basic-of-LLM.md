@@ -15,6 +15,9 @@ Setup environment for Python
 ```
 $python -m venv ./demo/venv
 $source ./demo/venv/bin/activate
+$export PATH=.:$(pwd)/demo/venv/bin/:$PATH
+$alias python=python3
+$alias pip=pip3
 ```
 
 Install
