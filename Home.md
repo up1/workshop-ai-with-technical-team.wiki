@@ -2,6 +2,12 @@
 
 ## Related courses and workshops
 * [Develop Basic LLM App](https://github.com/up1/workshop-basic-llm)
+* [Workshop AI-Assist coding](https://github.com/up1/demo-coding-20251020)
+  * Rules
+  * Swagger
+  * Flow chart diagram
+  * Spring boot 
+  * C#
 * [Demo AI Coding](https://github.com/up1/demo-ai-coding)
 * [Vibe coding](https://github.com/up1/workshop-vibe-coding)
 * [Demo function calling and MCP](https://github.com/up1/demo-mcp-notion)
