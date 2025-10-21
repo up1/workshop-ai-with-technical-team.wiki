@@ -15,5 +15,5 @@ or perform a new task that the prompt engineer could not achieve.
 
 
 ### Reference websites
-* [OpenAIFine-tuning](https://platform.openai.com/docs/guides/fine-tuning/fine-tuning)
+* [OpenAI Fine-tuning](https://platform.openai.com/docs/guides/fine-tuning/fine-tuning)
 * [Fine-tuning now available for GPT-4o](https://openai.com/index/gpt-4o-fine-tuning/)
