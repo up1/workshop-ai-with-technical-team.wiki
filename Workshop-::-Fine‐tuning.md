@@ -20,3 +20,4 @@ or perform a new task that the prompt engineer could not achieve.
 * [OpenAI Fine-tuning](https://platform.openai.com/docs/guides/fine-tuning/fine-tuning)
 * [Fine-tuning now available for GPT-4o](https://openai.com/index/gpt-4o-fine-tuning/)
 * https://huggingface.co/learn/llm-course/en/chapter11/1
+* https://docs.opentyphoon.ai/th/fine-tuning-deployment/
