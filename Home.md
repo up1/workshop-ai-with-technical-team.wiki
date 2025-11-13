@@ -2,6 +2,9 @@
 
 ## Related courses and workshops
 * [Develop Basic LLM App](https://github.com/up1/workshop-basic-llm)
+* [Demo vibe coding with GitHub Copilot Chat](https://github.com/up1/demo-report-app-20251113)
+   * Report web
+   * Python + Flask
 * [Workshop AI-Assist coding](https://github.com/up1/demo-coding-20251020)
   * Rules
   * Swagger
