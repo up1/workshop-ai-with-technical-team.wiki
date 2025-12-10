@@ -1,0 +1,9 @@
+# RAG Resources
+
+
+## RAG
+* [RAG Techniques](https://github.com/NirDiamant/RAG_Techniques)
+* [Awesome Retrieval Augmented Generation (RAG)](https://github.com/Danielskry/Awesome-RAG)
+
+## Chunking
+* [Breaking up is hard to do: Chunking in RAG applications](https://stackoverflow.blog/2024/12/27/breaking-up-is-hard-to-do-chunking-in-rag-applications/)
