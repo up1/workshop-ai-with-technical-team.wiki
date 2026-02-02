@@ -1,21 +1,20 @@
-## List of software
-* Programming language
+## List of required softwares
+* **Programming language**
   * [Python 3](https://www.python.org/)
   * [NodeJS 20](https://nodejs.org/en)
-* Text Editor
+* **Text Editor**
   * [VSCode](https://code.visualstudio.com/)
-  * [Cursor](https://www.cursor.com/)
+* **Create account (Free account) สมัครอย่างน้อย 1 ที่**
+  * [ChatGPT](https://chatgpt.com/)
+  * [Claude AI](https://claude.ai/)
+  * [Perplexity](https://www.perplexity.ai/)
+  * [Google Gemini](https://gemini.google.com/)
+
+### Optional
 * [Docker desktop](https://www.docker.com/products/docker-desktop/)
   * Install Vector Database
 * Local LLM
   * [Ollama 3](https://ollama.com/blog/llama3)
-* Create account (Free account)
-  * [ChatGPT](https://chatgpt.com/)
-  * [Claude AI](https://claude.ai/)
-  * [Perplexity](https://www.perplexity.ai/)
-  * [DeepSeek](https://www.deepseek.com/)
-
-### Optional
 * Workshop with coding
   * [GitHub Copilot in VSCode](https://code.visualstudio.com/docs/copilot/overview)
     * สามารถใช้ Free ได้ แต่ถ้าให้ใช้แบบ Team จะช่วยให้ไม่ติด limit ในการใช้งาน
