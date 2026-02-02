@@ -32,6 +32,7 @@
 * https://github.com/NirDiamant/RAG_Techniques
 * https://github.com/Danielskry/Awesome-RAG
 * [Cloudflare AutoRAG](https://blog.cloudflare.com/introducing-autorag-on-cloudflare/)
+* [PageIndex](https://github.com/VectifyAI/PageIndex)
 
 ## Tools
 * [Haiven team assistant](https://github.com/tw-haiven/haiven)
