@@ -14,3 +14,10 @@ Sample prompts
 * วางแผนธุรกิจจาก Insight ที่ได้
 * สร้างกราฟเพื่อหา Insight ที่น่าสนใจอันจาก Data ชุดนี้
 * สร้าง dashboard เพื่อวิเคราะห์ข้อมูลในไฟล์ csv นี้ โดยมีปุ่มให้ upload ไฟล์ csv ได้
+
+
+
+### Reference websites
+* [Basic data analysis](https://datalazy.com/articles/chatgpt-ai-for-excel-spreadsheet/)
+* [The AI Data Analyst](https://julius.ai/)
+* [Pandas AI](https://github.com/sinaptik-ai/pandas-ai/)
