@@ -2,6 +2,7 @@
 
 ## Related courses and workshops
 * [Course AI-Agent for Coding](https://github.com/up1/course-ai-coding-2026)
+* [Basic of LLM](https://github.com/up1/workshop-llm-and-ai-agent)
 * [Develop Basic LLM App](https://github.com/up1/workshop-basic-llm)
 * [Demo vibe coding with GitHub Copilot Chat](https://github.com/up1/demo-report-app-20251113)
    * Report web
