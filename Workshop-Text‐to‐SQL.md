@@ -12,3 +12,13 @@
 * Backend
   * REST API with NodeJS
   * Database = SQLite
+
+## UI Design
+* Design to Code
+* Code to Design
+
+### Tools
+  * [Figma MCP](https://www.figma.com/mcp-catalog/)
+  * [Pencil MCP](https://docs.pencil.dev/getting-started/ai-integration)
+
+
