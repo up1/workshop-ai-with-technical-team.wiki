@@ -3,3 +3,11 @@
 * [Vibe coding](https://github.com/up1/demo-text-to-sql)
   * Python and [Flask](https://flask.palletsprojects.com/en/stable/)
   * SQLite
+
+## Workshop with Full Stack development
+* Frontend
+  * Design UI and Design system
+  * ReactJS
+* Backend
+  * REST API with NodeJS
+  * Database = SQLite
