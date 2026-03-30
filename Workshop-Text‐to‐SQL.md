@@ -8,6 +8,7 @@
 * Frontend
   * Design UI and Design system
   * ReactJS
+  * Call REST API with fetch ot axios library
 * Backend
   * REST API with NodeJS
   * Database = SQLite
