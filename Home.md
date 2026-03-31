@@ -1,6 +1,7 @@
 # Welcome to the workshop-ai-with-technical-team wiki!
 
 ## Related courses and workshops
+* [Full stack with AI workshop](https://github.com/up1/demo-report-fullstack-202603)
 * [Course AI-Agent for Coding](https://github.com/up1/course-ai-coding-2026)
 * [Basic of LLM](https://github.com/up1/workshop-llm-and-ai-agent)
 * [Develop Basic LLM App](https://github.com/up1/workshop-basic-llm)
