@@ -51,8 +51,9 @@
 * https://www.gradio.app/
 
 ## Leader board
+* https://llm-stats.com/
+* https://arena.ai/leaderboard
 * https://ai-vs-thai-exams.pages.dev/
 * [SWE-bench](https://www.swebench.com/)
 * [ProLLM Benchmarks](https://www.prollm.ai/leaderboard)
 * [Embedding Leaderboard](https://huggingface.co/spaces/mteb/leaderboard)
-* https://arena.ai/leaderboard
