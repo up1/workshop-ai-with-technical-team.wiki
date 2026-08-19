@@ -48,7 +48,7 @@ from sentence_transformers import SentenceTransformer
 
 def get_sentence_embeddings(sentences):
     model = SentenceTransformer('sentence-transformers/all-MiniLM-L6-v2')
-    embeddings = model.encode(sentences, clean_up_tokenization_spaces=True)
+    embeddings = model.encode(sentences)
     return embeddings
 
 if __name__ == "__main__":
@@ -121,7 +121,7 @@ sentences = [
 ]
 
 # 2. Calculate embeddings by calling model.encode()
-embeddings = model.encode(sentences, clean_up_tokenization_spaces=True)
+embeddings = model.encode(sentences)
 print(embeddings.shape) # (item=3, dimension=384)
 
 # 3. Calculate the embedding similarities
