@@ -57,3 +57,4 @@
 * [SWE-bench](https://www.swebench.com/)
 * [ProLLM Benchmarks](https://www.prollm.ai/leaderboard)
 * [Embedding Leaderboard](https://huggingface.co/spaces/mteb/leaderboard)
+* [BIRD-SQL :: Text-to-SQL](https://bird-bench.github.io/)
