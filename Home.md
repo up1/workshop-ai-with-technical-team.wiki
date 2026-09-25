@@ -4,6 +4,7 @@
 * [Full stack with AI workshop](https://github.com/up1/demo-report-fullstack-202603)
 * [Course AI-Agent for Coding](https://github.com/up1/course-ai-coding-2026)
 * [Basic of LLM](https://github.com/up1/workshop-llm-and-ai-agent)
+  * https://github.com/up1/demo-customer-support-with-tool-calling
 * [Develop Basic LLM App](https://github.com/up1/workshop-basic-llm)
 * [Demo vibe coding with GitHub Copilot Chat](https://github.com/up1/demo-report-app-20251113)
    * Report web
