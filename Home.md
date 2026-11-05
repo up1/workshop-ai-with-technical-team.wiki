@@ -18,6 +18,8 @@
 * [Demo AI Coding](https://github.com/up1/demo-ai-coding)
 * [Vibe coding](https://github.com/up1/workshop-vibe-coding)
 * [Demo function calling and MCP](https://github.com/up1/demo-mcp-notion)
+* IMC 2026/11
+  * https://github.com/up1/demo-imc-ai-20261105
 
 ## Cookbooks
 * [OpenAI](https://github.com/openai/openai-cookbook)
